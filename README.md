@@ -15,9 +15,9 @@
 | Ad platforms | Meta Ads and Google Ads, in one server |
 | Official MCP Registry | [`br.com.adseditor/mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=br.com.adseditor) |
 | Tool catalog with every tool name | [adseditor.app/mcp](https://adseditor.app/mcp) (English) · [adseditor.com.br/mcp](https://adseditor.com.br/mcp) (Português) |
-| Price | MCP is included from the Pro plan (US$39/month or R$197/month), 7-day free trial |
+| Price | MCP is included from the Pro plan (US$99/month or R$197/month), 7-day free trial, no credit card |
 
-Ads Editor is an independent product. It is **not** Google Ads Editor and not a Meta or Google product; it connects through the official Meta Marketing API and Google Ads API.
+Ads Editor is an independent platform that connects through the official Meta Marketing API and Google Ads API.
 
 ## Contents
 
@@ -41,7 +41,7 @@ You ask, the assistant picks the Ads Editor tools it needs, and you get the numb
 - **Google Ads:** Search, Performance Max and Shopping campaigns, ad groups and responsive search ads, keywords, search terms, shared negative keyword lists, assets (sitelinks, callouts, snippets), audiences, schedules, device bids, conversions (including offline), labels and experiments.
 - **Platform guardrails from chat:** automated rules, metric alerts, balance monitor and spend alerts, shareable client reports and sales attributed by UTM from 33 checkout and e-commerce platforms.
 
-For comparison: Google's own [Google Ads MCP server](https://github.com/googleads/google-ads-mcp) exposes three read-only tools (`search`, `get_resource_metadata`, `list_accessible_customers`, checked on 17 Oct 2026). Ads Editor MCP covers Meta Ads and Google Ads together and can write to the accounts, within each user's permissions.
+For comparison: Google's own [Google Ads MCP server](https://github.com/googleads/google-ads-mcp) runs reports and makes partial changes: asset creation, video uploads, labels and negative keywords. It does not create, edit, pause or enable campaigns, ad groups, ads, budgets or bids ([Google's documentation](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server), checked on 28 Dec 2026). Ads Editor MCP covers Meta Ads and Google Ads together, including campaigns, ads, budgets and bids, within each user's permissions.
 
 ## The 354 tools by category
 
@@ -240,7 +240,7 @@ Open a **new** conversation after connecting: a chat opened before the connector
 
 ## Plans and limits
 
-MCP is included from the **Pro** plan: US$39/month on [adseditor.app/pricing](https://adseditor.app/pricing) or R$197/month on [adseditor.com.br/pricing](https://adseditor.com.br/pricing), 20% off on yearly billing. The 7-day free trial includes MCP. AI optimization tools need the Business plan or above. The pricing pages are the source of truth.
+MCP is included from the **Pro** plan: US$99/month on [adseditor.app/pricing](https://adseditor.app/pricing) or R$197/month on [adseditor.com.br/pricing](https://adseditor.com.br/pricing), 20% off on yearly billing. The 7-day free trial includes MCP. AI optimization tools need the Business plan or above. The pricing pages are the source of truth.
 
 ## FAQ
 
@@ -259,8 +259,8 @@ Ads Editor works with Meta Ads and Google Ads only (no TikTok, LinkedIn or other
 **Is the server open source?**
 No. This repository holds the public connection package (`server.json`, `mcp.json`, Cursor plugin metadata, logo) and documentation. The server runs on Ads Editor infrastructure.
 
-**Is Ads Editor the same as Google Ads Editor?**
-No. Google Ads Editor is Google's free desktop app for Google Ads only. Ads Editor is an independent web and iPhone platform for Meta Ads and Google Ads across many accounts.
+**How does Ads Editor compare with Google Ads Editor?**
+Google Ads Editor is Google's free desktop app for Google Ads. Ads Editor is an independent web and iPhone platform for Meta Ads and Google Ads across many accounts, and many teams use both.
 
 ## Links
 
@@ -287,7 +287,7 @@ O **Ads Editor MCP** é o servidor MCP remoto do [Ads Editor](https://adseditor.
 - **Cursor:** o mesmo `mcp.json` da seção em inglês, com a URL `.com.br`.
 - **Plano:** MCP a partir do Pro (R$ 197 por mês), 7 dias de teste. Catálogo completo em [adseditor.com.br/mcp](https://adseditor.com.br/mcp).
 
-O Ads Editor é uma plataforma independente. Não é o Google Ads Editor nem produto da Meta ou do Google.
+O Ads Editor é uma plataforma independente, conectada pelas APIs oficiais da Meta e do Google Ads.
 
 ## About this repository
 
